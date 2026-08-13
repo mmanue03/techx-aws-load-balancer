@@ -33,3 +33,21 @@ After Server 1 was restarted and passed its health checks, the load balancer beg
 ## Result
 
 The project successfully demonstrates load balancing, health checks, and basic failover using AWS.
+
+## Screenshots
+
+### Application Load Balancer
+
+![Application Load Balancer](albactive.png)
+
+### Healthy Targets
+
+![Healthy Targets](targetshealthy.png)
+
+### Load Balancing Test - Server 1
+
+![Server 1](loadbalancerserver1.png)
+
+### Load Balancing Test - Server 2
+
+![Server 2](loadbalancerserver2.png)
